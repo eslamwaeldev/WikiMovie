@@ -1,5 +1,5 @@
 import { createBrowserRouter } from "react-router";
-import { DefaultLayout, ErrorPage, HomePage } from "./dynamicLoader";
+import { DefaultLayout, ErrorPage, HomePage, MoviePage } from "./dynamicLoader";
 
 const router = createBrowserRouter([
   {
@@ -10,6 +10,10 @@ const router = createBrowserRouter([
       {
         path: "/",
         element: <HomePage />,
+      },
+      {
+        path: "/movie/:movieId",
+        element: <MoviePage />,
       },
     ],
   },
