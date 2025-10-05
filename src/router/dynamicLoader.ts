@@ -7,3 +7,4 @@ export const DefaultLayout = ComponentsLoader(lazy(() => import("../layouts/Defa
 //Pages
 export const ErrorPage = ComponentsLoader(lazy(() => import("../pages/ErrorPage")));
 export const HomePage = ComponentsLoader(lazy(() => import("../pages/HomePage")));
+export const MoviePage = ComponentsLoader(lazy(() => import("../pages/MoviePage")));
